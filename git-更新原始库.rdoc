@@ -1,0 +1,9 @@
+Welcome to the cultivate wiki!
+==  git remote -v
+=== origin  https://github.com/liuxinfengabc/zup-bis.git (fetch)
+=== origin  https://github.com/liuxinfengabc/zup-bis.git (push)
+
+
+== git remote add upstream https://github.com/wangshuo25/zup-bis.git
+==  git merge upstream/master
+
